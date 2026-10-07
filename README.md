@@ -1,2 +1,2 @@
-# ANALYSIS-OF-QUANTUM-PARTICLE-CONFINEMENT-IN-2D-POTENTIALS-USING-NUMERICAL-TECHNIQUES-
-ANALYSIS OF QUANTUM PARTICLE CONFINEMENT IN 2D POTENTIALS USING NUMERICAL TECHNIQUES 
+# ANALYSIS OF QUANTUM PARTICLE CONFINEMENT IN 2D POTENTIALS USING NUMERICAL TECHNIQUES
+MATLAB-based numerical study of quantum particle confinement in 2D potential fields using the Finite Difference Method (FDM). Solves the time-independent Schrödinger equation on a 100×100 grid and computes low-lying energy eigenvalues/eigenfunctions using MATLAB’s sparse eigs() solver. Includes simulations of infinite square well, harmonic oscillator, Gaussian, inverted Gaussian, Yukawa, and user-defined potentials, with 3D visualizations of wavefunctions and probability densities.
