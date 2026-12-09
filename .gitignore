@@ -1,0 +1,22 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.mex*
+*.slxc
+slprj/
+codegen/
+
+# Simulation exports (keep source assets in a dedicated folder if needed)
+*.fig
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.log
