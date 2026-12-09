@@ -93,8 +93,9 @@ Suggestions, bug reports, and improvements are welcome. Please read [CONTRIBUTIN
 ## Author
 
 **Washiul Istiak Hisham**  
-Department of Electrical and Electronic Engineering (EEE),  
-Bangladesh University of Engineering and Technology (BUET).
+Undergraduate Student, Department of Electrical and Electronic Engineering (EEE)  
+**Bangladesh University of Engineering and Technology (BUET)**  
+GitHub: [@wihisham](https://github.com/wihisham)
 
 ---
 
