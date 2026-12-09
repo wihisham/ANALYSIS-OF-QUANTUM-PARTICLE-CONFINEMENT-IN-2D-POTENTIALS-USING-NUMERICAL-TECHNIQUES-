@@ -2,13 +2,13 @@ function result = solveQuantum2D(potentialType,N,L,numStates,customExpression)
 % SOLVEQUANTUM2D Sparse finite-difference solution of the 2-D Hamiltonian.
 % Uses dimensionless units hbar=m=1 and homogeneous Dirichlet boundaries.
 
-if N < 10 || N > 200 || N ~= round(N)
+if ~isscalar(N) || ~isfinite(N) || N < 10 || N > 200 || N ~= round(N)
     error('N must be an integer between 10 and 200.');
 end
 if ~isscalar(L) || ~isfinite(L) || L <= 0
     error('L must be a positive finite scalar.');
 end
-if numStates < 1 || numStates >= N^2
+if ~isscalar(numStates) || ~isfinite(numStates) || numStates < 1 || numStates >= N^2 || numStates ~= round(numStates)
     error('numStates must be positive and smaller than N^2.');
 end
 
@@ -30,7 +30,7 @@ switch potentialType
     case 'Yukawa Potential'
         coupling = 1;
         screening = 1;
-        softening = dx/2;
+        softening = 0.05;
         V = -coupling*exp(-screening*r)./sqrt(r.^2+softening^2);
     case 'User Defined'
         if isempty(strtrim(customExpression))
@@ -66,7 +66,7 @@ opts.disp = 0;
 [energies,order] = sort(real(diag(E)),'ascend');
 states = states(:,order);
 
-wavefunctions = zeros(N,N,numStates);
+wavefunctions = zeros(N,N,numStates,'like',states);
 for j = 1:numStates
     psi = reshape(states(:,j),N,N);
     psi = psi/sqrt(sum(abs(psi(:)).^2)*dx^2);
