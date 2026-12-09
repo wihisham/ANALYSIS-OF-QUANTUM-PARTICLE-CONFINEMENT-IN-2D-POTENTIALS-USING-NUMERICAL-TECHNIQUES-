@@ -1,0 +1,18 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.fig
+*.mlx.autosave
+
+# Generated output
+results/
+output/
+*.png
+*.jpg
+*.csv
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
